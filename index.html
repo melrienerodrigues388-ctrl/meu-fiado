@@ -2,6 +2,7 @@
 <html lang="pt-BR"><head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="manifest" href="manifest.json"><link rel="apple-touch-icon" href="icone-192.png"><meta name="theme-color" content="#6b3fd4">
 <title>Meu Fiado</title>
 <meta name="claude:search" content="Controle de fiado pessoal e colorido: anota compras na padaria, no açougue e na frutaria, desconta de um dinheiro reservado no mês, registra pagamentos e mostra em barras o que mais pesa e o que dá para evitar.">
 <style>
@@ -110,4 +111,4 @@ function local(){
   col.onSnapshot(s=>{docs=s.docs.map(d=>({...d.data(),id:d.id}));trava(false);if($('msg').textContent==='Carregando…')$('msg').textContent='';desenha()},falha);
  }catch(e){falha()}
 })();
-</script></body></html>
+</script><script>if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js');</script></body></html>
